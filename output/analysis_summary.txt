@@ -1,0 +1,10 @@
+SYNTHETIC DATA PROJECT SUMMARY
+Customers: 5000
+Active customers: 4638
+Churn rate: 7.24%
+Active monthly revenue INR: 2,676,472
+ARPU proxy INR: 577.07
+Chi-square p-value: 0.000000
+
+Interpretation: Review complaint-group churn rates and the chi-square p-value together.
+Association does not prove complaints cause churn. This is synthetic data, not Jio reporting.
